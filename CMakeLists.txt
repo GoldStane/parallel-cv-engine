@@ -9,6 +9,7 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 add_executable(main 
     src/main.cpp
     src/image.cpp
+    src/readFile.cpp
 )
 
 target_include_directories(main PRIVATE include)
