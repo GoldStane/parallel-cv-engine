@@ -8,6 +8,7 @@ Image::Image(int width, int height, int channels=3)
     channels_(channels),
     data_(width * height * channels)
 {
+    
 }
 
 int Image::getWidth() const { return width_; }

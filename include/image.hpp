@@ -9,6 +9,8 @@ private:
     int height_ {};
     int channels_ {};
 
+    int type_ {};
+
     std::vector<std::uint8_t> data_;
 
 public:

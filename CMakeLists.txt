@@ -10,6 +10,7 @@ add_executable(main
     src/main.cpp
     src/image.cpp
     src/readFile.cpp
+    src/decodeFile.cpp
 )
 
 target_include_directories(main PRIVATE include)
